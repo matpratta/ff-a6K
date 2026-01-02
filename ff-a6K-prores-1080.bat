@@ -16,7 +16,7 @@ SET "Q_LEVEL=2"
 
 rem Find our quality level
 
-IF "%2" == "1" (
+IF "%2" == "0" (
     SET "Q_NAME=Proxy"
     SET "Q_PREFIX=PX"
     SET "Q_LEVEL=0"
